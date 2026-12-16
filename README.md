@@ -108,6 +108,26 @@ The forecasting page displays historical monthly invoice amounts and a 12-month 
 
 This page provides background information about the project, the data sources, and key terms used throughout the dashboard. It also includes contact information and can be accessed through the information buttons on the other report pages.
 
+### Dashboard Screenshots
+
+Below are screenshots of the four pages included in the completed Power BI dashboard.
+
+**1. Overview**
+
+![Power BI Overview](plots/pbi_overview.png)
+
+**2. Delay Analysis**
+
+![Power BI Delay Analysis](plots/pbi_delay_analysis.png)
+
+**3. Forecasting by Mode**
+
+![Power BI Forecasting](plots/pbi_forecasting.png)
+
+**4. Data, Terms, and Definitions**
+
+![Power BI Definitions](plots/pbi_definitions.png)
+
 ### Power BI File
 
 The completed Power BI report is available here:
