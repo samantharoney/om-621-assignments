@@ -162,4 +162,4 @@ Although e.l.f. Beauty was selected as the example company for the course scenar
 
 ## References
 
-References used for the project are included in the original assignment materials. Any additional sources used in the final analysis should be listed here in the required citation format.
+References used for the project are included in the original assignment materials.
