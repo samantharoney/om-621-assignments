@@ -53,6 +53,10 @@ The storyboard developed for Assignment 1 follows six stages:
 5. **Forecast costs:** Use historical information to estimate costs for shipments that have not yet been invoiced and project future spending.
 6. **Support decisions:** Present actual, estimated, and forecasted transportation costs in a way that helps decision-makers monitor spending.
 
+![OM 621 Assignment 1 Storyboard](assignment-1/storyboard.png)
+
+[View Revised Assignment 1 PDF](assignment-1/assignment_1_OM621_REV.pdf)
+
 ## Assignment 2: Python Data Analysis
 
 ### Overview
@@ -144,6 +148,7 @@ The repository is organized into folders to keep the project files easy to find.
 - **notebook/** – Contains the Python notebook used for Assignment 2.
 - **plots/** – Contains the final Python visualizations and Power BI dashboard screenshots.
 - **pbi/** – Contains the completed Power BI report.
+- **assignment-1/** – Contains the revised Assignment 1 PDF, storyboard image, and folder README.
 
 ## Overall Accomplishments
 
