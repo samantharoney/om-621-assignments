@@ -162,4 +162,10 @@ Although e.l.f. Beauty was selected as the example company for the course scenar
 
 ## References
 
-References used for the project are included in the original assignment materials.
+e.l.f. Beauty, Inc. (2022). Quarterly report (Form 10-Q). U.S. Securities and Exchange Commission. https://www.sec.gov/Archives/edgar/data/1600033/000160003322000036/elf-20220630.htm
+
+e.l.f. Beauty, Inc. (2026). Annual report (Form 10-K). U.S. Securities and Exchange Commission. https://investor.elfbeauty.com/stock-and-financial/latest-annual-report-and-proxy-statement
+
+Microsoft. (2026, November 29). Create a card visual in Power BI. Microsoft Learn. https://learn.microsoft.com/en-us/power-bi/visuals/power-bi-visualization-card
+
+OpenAI. (2026). ChatGPT (November 6 version) [Large language model]. https://chat.openai.com/
